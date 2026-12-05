@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:bb9af7,100:7aa2f7&height=200&section=header&text=Oscar&fontSize=60&fontColor=000000&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Cybersecurity%20and%20Data&descAlignY=58&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:bb9af7,100:7aa2f7&height=200&section=header&text=Andres0104-stack&fontSize=60&fontColor=000000&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Cybersecurity%20and%20Data&descAlignY=58&descSize=18" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Learning+cybersecurity;Analyzing+data+with+SQL+and+Python;Building+my+portfolio" />
 
