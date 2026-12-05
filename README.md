@@ -71,10 +71,6 @@ I'm currently developing my skills in **Data Analytics, Cybersecurity, Software 
 
 ##  GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Andres0104-stack&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andres0104-stack&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Andres0104-stack&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
